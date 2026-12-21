@@ -1,5 +1,9 @@
 # Novelty Judge Protocol
 
+> **Unaudited research code. Do not deploy with real funds.** Token parameters are placeholders.
+
+[![CI](https://github.com/Mattboss10/novelty-judge-protocol/actions/workflows/ci.yml/badge.svg)](https://github.com/Mattboss10/novelty-judge-protocol/actions/workflows/ci.yml)
+
 A deterministic judging protocol for real-world novelty. Blockchains cannot verify meaning, so the protocol
 does not pretend subjectivity away. It makes everything around the subjective judgment deterministic:
 
@@ -161,6 +165,11 @@ module docstring for how Unicode normalization is pinned).
 - **Content availability** is off-chain. The protocol binds content by hash. Curators and submitters must pin
   the canonical bytes (file CIDs are standard CIDv1 raw).
 - Not audited. Parameters in tests and in the deploy script are placeholders.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and the rules every change must keep. Report
+vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 
 ## License
 
