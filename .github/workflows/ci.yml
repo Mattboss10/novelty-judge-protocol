@@ -13,15 +13,16 @@ jobs:
     name: Foundry (build, format, sizes, tests)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 24
           cache: npm
       - run: npm ci
       - uses: foundry-rs/foundry-toolchain@v1
         with:
-          version: stable
+          # Pinned: forge fmt output differs between releases. Bump together with local toolchains.
+          version: v1.7.1
       - name: Format
         run: forge fmt --check
       - name: Build and check contract sizes (EIP-170)
@@ -41,8 +42,8 @@ jobs:
         # Several interpreters on purpose: manifests must be byte-identical across Python versions.
         python: ["3.10", "3.12", "3.13"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python }}
       - run: pip install pytest mypy

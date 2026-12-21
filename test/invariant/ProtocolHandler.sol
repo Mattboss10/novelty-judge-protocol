@@ -96,8 +96,9 @@ contract ProtocolHandler is TestBase {
     function register(uint256 actorSeed, uint256 cidSeed) external {
         calls[msg.sig]++;
         address who = submitters[actorSeed % submitters.length];
+        // One in three submissions is plagiarised: an exact duplicate of a corpus entry.
         bytes32 cid = cidSeed % 3 == 0
-            ? corpus.digests[cidSeed % corpus.digests.length]  // plagiarised: exact duplicate of a corpus entry
+            ? corpus.digests[cidSeed % corpus.digests.length]
             : keccak256(abi.encode("novel", cidSeed % 64));
         if (registry.reservedBy(cid) != 0) return;
         bytes32 salt = keccak256(abi.encode(nonce++));
