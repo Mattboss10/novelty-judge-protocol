@@ -1,0 +1,415 @@
+{
+  "entries": [
+    {
+      "digest": "0xfd8bc493184ad217dbfd94c994851db2baecbac64533f3917ec7b086560ba6d3",
+      "index": 0,
+      "kind": 1,
+      "leaf": "0x90d0d245afeafa73d2eeb3db696d7f42c21ee03f313285504fd7a81462cddd1a",
+      "path": "README.txt",
+      "pathHash": "0xb01eeed0ec6fc4f4799e44c7b4084e649d6eee4f1aca52ac935553ff82108398",
+      "proof": [
+        "0x8d0e767699d017fa39027fe4c11aeeb039d25bc90da99e8cce0ce67cc5e2f121",
+        "0x12d835ec971453919aa8d9eac7d1504ac46e9a0c617d06e2610b8b076f05b200",
+        "0xc6db634e2dabdb8a4c1dccae4b19c6df1c191e3b8c97d00fff04a4d0cd64b668",
+        "0xb91a1c2904bdca4aa74ac9b82d43e5043ae0d77e81f87e29a16faa4d7763b36a",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0x55a8f88b4af20430965eb0bb2db2dddb3f346463a5d86863d43b4cd63c49a9e2",
+      "index": 1,
+      "kind": 2,
+      "leaf": "0x8d0e767699d017fa39027fe4c11aeeb039d25bc90da99e8cce0ce67cc5e2f121",
+      "path": "data",
+      "pathHash": "0x3a6eb0790f39ac87c94f3856b2dd2c5d110e6811602261a9a923d3bb23adc8b7",
+      "proof": [
+        "0x90d0d245afeafa73d2eeb3db696d7f42c21ee03f313285504fd7a81462cddd1a",
+        "0x12d835ec971453919aa8d9eac7d1504ac46e9a0c617d06e2610b8b076f05b200",
+        "0xc6db634e2dabdb8a4c1dccae4b19c6df1c191e3b8c97d00fff04a4d0cd64b668",
+        "0xb91a1c2904bdca4aa74ac9b82d43e5043ae0d77e81f87e29a16faa4d7763b36a",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0x40aff2e9d2d8922e47afd4648e6967497158785fbd1da870e7110266bf944880",
+      "index": 2,
+      "kind": 1,
+      "leaf": "0x0c37333b4aea5b79440325ae521d7b69dcf521334b78e82c19e8da88b75b6539",
+      "path": "data/blob.bin",
+      "pathHash": "0x1daf508dbf309f483a27faa50fe5c08613694636d486e6043d7f1ad639ba21ad",
+      "proof": [
+        "0xea196a780afc7cfd3d78317a77d07e39128ecf0da9256371460877e3de1d32b6",
+        "0x88108201e768c1b31e60cc5461cd683a7f08f0cd74333601ff91f65a510b8c6b",
+        "0xc6db634e2dabdb8a4c1dccae4b19c6df1c191e3b8c97d00fff04a4d0cd64b668",
+        "0xb91a1c2904bdca4aa74ac9b82d43e5043ae0d77e81f87e29a16faa4d7763b36a",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "index": 3,
+      "kind": 1,
+      "leaf": "0xea196a780afc7cfd3d78317a77d07e39128ecf0da9256371460877e3de1d32b6",
+      "path": "data/empty.txt",
+      "pathHash": "0xdea8aebb02492d40de0fc3b0505add87a695134f0daef63adbf758bf62c8d02a",
+      "proof": [
+        "0x0c37333b4aea5b79440325ae521d7b69dcf521334b78e82c19e8da88b75b6539",
+        "0x88108201e768c1b31e60cc5461cd683a7f08f0cd74333601ff91f65a510b8c6b",
+        "0xc6db634e2dabdb8a4c1dccae4b19c6df1c191e3b8c97d00fff04a4d0cd64b668",
+        "0xb91a1c2904bdca4aa74ac9b82d43e5043ae0d77e81f87e29a16faa4d7763b36a",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0x3744dec75bdee1fc19c9eb68145f67b436d35825e37d2241f89aa9ea359fce0f",
+      "index": 4,
+      "kind": 2,
+      "leaf": "0x38fe62e793b55399eba4ba719b7e50024436680b12ec32b5327109b1f6ae1805",
+      "path": "notes",
+      "pathHash": "0xab5aa97074c454a0632057e704220d9a6678fbf773a0a5806fc09b8173b07309",
+      "proof": [
+        "0x2431c09ffe6926a01c390b4b199721e855fbdfb9f298d7c7186c25ea1b31e148",
+        "0x9b0da1f1991218a63fd10546c4f207fb88d97731a3dec34a5c52107b69d09754",
+        "0x5c4094620cbe4ef323c2edfc7b2b224b0121d8787cda997c717fdde5a7c44ea9",
+        "0xb91a1c2904bdca4aa74ac9b82d43e5043ae0d77e81f87e29a16faa4d7763b36a",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0xe7d13b7cffbd9185e079f7ab13a44520aa759022647d173cf06b9e1fed87652b",
+      "index": 5,
+      "kind": 1,
+      "leaf": "0x2431c09ffe6926a01c390b4b199721e855fbdfb9f298d7c7186c25ea1b31e148",
+      "path": "notes/idea.txt",
+      "pathHash": "0x07d65b10efbaaf59fb9ad6d9e82ce670646aa0fce24ae2c8239825d97d6fc0ab",
+      "proof": [
+        "0x38fe62e793b55399eba4ba719b7e50024436680b12ec32b5327109b1f6ae1805",
+        "0x9b0da1f1991218a63fd10546c4f207fb88d97731a3dec34a5c52107b69d09754",
+        "0x5c4094620cbe4ef323c2edfc7b2b224b0121d8787cda997c717fdde5a7c44ea9",
+        "0xb91a1c2904bdca4aa74ac9b82d43e5043ae0d77e81f87e29a16faa4d7763b36a",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0x2c815baf8394f51cdbafe41fc58097d396f39c72d6bd3a817f3e69e30e7b3117",
+      "index": 6,
+      "kind": 2,
+      "leaf": "0x5e7ddccb482dbe437660320593129cb59e2881c63b7369146e79db0f303c106f",
+      "path": "papers",
+      "pathHash": "0x8bddf4c0f769a0125ce2a2a0c6464bbd8fb9a679acc1ace032a7d08b0c7a5b5b",
+      "proof": [
+        "0xbf78e3471264676749696a1d17ead38839f3286d8cf817045526e05981591e53",
+        "0xee673b65058f9f867530795aebc6beff7639f33e927e630f2236e2169b6f0759",
+        "0x5c4094620cbe4ef323c2edfc7b2b224b0121d8787cda997c717fdde5a7c44ea9",
+        "0xb91a1c2904bdca4aa74ac9b82d43e5043ae0d77e81f87e29a16faa4d7763b36a",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0xe4ae18cb475211016fe001afbc7f1bbaa979eb5fac8491b5104b9ef115feb818",
+      "index": 7,
+      "kind": 1,
+      "leaf": "0xbf78e3471264676749696a1d17ead38839f3286d8cf817045526e05981591e53",
+      "path": "papers/attention.txt",
+      "pathHash": "0x910fb2b6895e0f452111207a53592a19fd9c043670238483c7367211fbc09d7b",
+      "proof": [
+        "0x5e7ddccb482dbe437660320593129cb59e2881c63b7369146e79db0f303c106f",
+        "0xee673b65058f9f867530795aebc6beff7639f33e927e630f2236e2169b6f0759",
+        "0x5c4094620cbe4ef323c2edfc7b2b224b0121d8787cda997c717fdde5a7c44ea9",
+        "0xb91a1c2904bdca4aa74ac9b82d43e5043ae0d77e81f87e29a16faa4d7763b36a",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0x2de29fc18b6022abcbce6de0f84c3571ff5633af947825a2ef512f4151217115",
+      "index": 8,
+      "kind": 1,
+      "leaf": "0xceea84d6d9756a27d414e8e963b0db6ed4660eea3c12b789e668589bd93e4c11",
+      "path": "papers/café.md",
+      "pathHash": "0x9a8e319afd17226d625955c15274c4dfc8b4a21c9ef0bb236e3701d23c0890f7",
+      "proof": [
+        "0x6db40315bff6cb5847a826d5b1c55c6f9a2eeeadf3b579ed93a5916d1755fdc1",
+        "0xd2a4e01ef355f1a9bf8021aca40a1cf7feb7d9b844e2e3231f9cf28029315e2f",
+        "0xee208419d2abb0ab852a23352e4a2012147146bbe0fbf3b91737109c88d5dba6",
+        "0x1d6544a2573aa56a1baf5a4e124249a823ddeac15e6fa341e72b8f700de43374",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0x6907fcca702ca823f0aa63c25eb25b5af3521e0b3960f6ca62484892fb045d93",
+      "index": 9,
+      "kind": 1,
+      "leaf": "0x6db40315bff6cb5847a826d5b1c55c6f9a2eeeadf3b579ed93a5916d1755fdc1",
+      "path": "papers/results.json",
+      "pathHash": "0xa8ea82d1b4c876344bd296e207ea1adb373b7bacd89c494cdb48fc66d00d8797",
+      "proof": [
+        "0xceea84d6d9756a27d414e8e963b0db6ed4660eea3c12b789e668589bd93e4c11",
+        "0xd2a4e01ef355f1a9bf8021aca40a1cf7feb7d9b844e2e3231f9cf28029315e2f",
+        "0xee208419d2abb0ab852a23352e4a2012147146bbe0fbf3b91737109c88d5dba6",
+        "0x1d6544a2573aa56a1baf5a4e124249a823ddeac15e6fa341e72b8f700de43374",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0x1aa6287aa98d9a8cb992e85e9a673cc9e6cadb1361aa5749445cf9b9ea09fe99",
+      "index": 10,
+      "kind": 2,
+      "leaf": "0xe96976d5b86877696ab4670f5a7438857d37d989f1aa652e581250471fea1a7e",
+      "path": "repos",
+      "pathHash": "0x515c3f7b433c0b6a6ce3a2450090b3cdecc949b64d1fea07cb646cd49228acb7",
+      "proof": [
+        "0x11926d5a80271ba886bf0123a303204451ed0d1b6a8c41039719247fed2bcacf",
+        "0x98fa424fe5e5078428901e55f29710b40aa020d15fd4d569f9f9619f3768a106",
+        "0xee208419d2abb0ab852a23352e4a2012147146bbe0fbf3b91737109c88d5dba6",
+        "0x1d6544a2573aa56a1baf5a4e124249a823ddeac15e6fa341e72b8f700de43374",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0xcd65ac1048d65bab525055cfa36a0b570e2ac9945e7e7efc1b507ffc73e1af9b",
+      "index": 11,
+      "kind": 2,
+      "leaf": "0x11926d5a80271ba886bf0123a303204451ed0d1b6a8c41039719247fed2bcacf",
+      "path": "repos/sorter",
+      "pathHash": "0xe01169d84239d7a7324e9b479219a150fac040079f78c719971db88ebc90e469",
+      "proof": [
+        "0xe96976d5b86877696ab4670f5a7438857d37d989f1aa652e581250471fea1a7e",
+        "0x98fa424fe5e5078428901e55f29710b40aa020d15fd4d569f9f9619f3768a106",
+        "0xee208419d2abb0ab852a23352e4a2012147146bbe0fbf3b91737109c88d5dba6",
+        "0x1d6544a2573aa56a1baf5a4e124249a823ddeac15e6fa341e72b8f700de43374",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0xadc37366f403835c1470ab2df93d3837d4719372fc1ef8593d922e06f033f8b2",
+      "index": 12,
+      "kind": 1,
+      "leaf": "0xe3cda57bbc8305de18a58844bf96186e434451101292c28abff7c8d0a1723155",
+      "path": "repos/sorter/LICENSE",
+      "pathHash": "0x7da5fdaac39272720605d98d5dad6ce1d1b8b81aa124785b4a8fd53080bce9bb",
+      "proof": [
+        "0xe2d428ee25c2fdfc9e27908e5c9593f702cb163b1f8d09a9d4746a2e6e56e0c7",
+        "0x523a744d217ecd5a26bcc13b03d782acf3305c5e824ea97616fb882bd8ba881e",
+        "0x1cfccfa4c530a971e68c6910f996cc890b2972e29a6d0625763d863370019eb8",
+        "0x1d6544a2573aa56a1baf5a4e124249a823ddeac15e6fa341e72b8f700de43374",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0xfdeb4bfefb7aac774912df8ae86180544059dfae42d824df47df9c7a2b9c9f48",
+      "index": 13,
+      "kind": 1,
+      "leaf": "0xe2d428ee25c2fdfc9e27908e5c9593f702cb163b1f8d09a9d4746a2e6e56e0c7",
+      "path": "repos/sorter/README.md",
+      "pathHash": "0x7d3d0aecbec4e37473b768ffb843d7b8b554f1dd85c8cdd26934987bcd4c821f",
+      "proof": [
+        "0xe3cda57bbc8305de18a58844bf96186e434451101292c28abff7c8d0a1723155",
+        "0x523a744d217ecd5a26bcc13b03d782acf3305c5e824ea97616fb882bd8ba881e",
+        "0x1cfccfa4c530a971e68c6910f996cc890b2972e29a6d0625763d863370019eb8",
+        "0x1d6544a2573aa56a1baf5a4e124249a823ddeac15e6fa341e72b8f700de43374",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0x7954d9f5f85f353250d07eeb33132f00e452647838561356f85698819291b99a",
+      "index": 14,
+      "kind": 2,
+      "leaf": "0x557a80893d214d843160eb13f1c66c194d562c2a0d2adc7c0b714ff246b05a93",
+      "path": "repos/sorter/src",
+      "pathHash": "0xfa028ff7ed94bf499857b9c64875b8123983552ab5efdfdc9d65d09437b42ad8",
+      "proof": [
+        "0x0dfed818fc0e952dbc2865884385c664a10e1596836cad9a66f6bd500812f47f",
+        "0xad9195c17c332b506d3fd1674e88a232ffb8b46f557c6aa36ec1bb4c8db24f36",
+        "0x1cfccfa4c530a971e68c6910f996cc890b2972e29a6d0625763d863370019eb8",
+        "0x1d6544a2573aa56a1baf5a4e124249a823ddeac15e6fa341e72b8f700de43374",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0x9ff99d45c12c741581fd23b75cb7b6ce2cde43c7f89b6221353fd34e6b157cf7",
+      "index": 15,
+      "kind": 1,
+      "leaf": "0x0dfed818fc0e952dbc2865884385c664a10e1596836cad9a66f6bd500812f47f",
+      "path": "repos/sorter/src/sort.py",
+      "pathHash": "0x87998c1f6a22918636c6b82c68375c3135c87f208bd48e5b3948ff4077f0cb65",
+      "proof": [
+        "0x557a80893d214d843160eb13f1c66c194d562c2a0d2adc7c0b714ff246b05a93",
+        "0xad9195c17c332b506d3fd1674e88a232ffb8b46f557c6aa36ec1bb4c8db24f36",
+        "0x1cfccfa4c530a971e68c6910f996cc890b2972e29a6d0625763d863370019eb8",
+        "0x1d6544a2573aa56a1baf5a4e124249a823ddeac15e6fa341e72b8f700de43374",
+        "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae"
+      ]
+    },
+    {
+      "digest": "0x534a80df716ceb1ba5f08478f902229c79ba4eb041ec0f407bf1cf038d38d31d",
+      "index": 16,
+      "kind": 1,
+      "leaf": "0xbd45395a3a07c304019d4a4e441680119cc2d897b24428e6bcc3438019c994ae",
+      "path": "repos/sorter/src/util.py",
+      "pathHash": "0x896bb949f86e9d6e5865e1437e310fc1b6da572b42b961d7d36860b28e9c7d57",
+      "proof": [
+        "0x448cc600d24569ffd785f4ce5d99ca124ec73f96472286ff3dacf92487b9014a"
+      ]
+    }
+  ],
+  "entryCount": 17,
+  "manifestDigest": "0x181428e1d8eb2cd64d58564d27809c062c47e33496ffb849e0302f88436e831f",
+  "merkle": [
+    {
+      "n": 0,
+      "root": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "n": 1,
+      "root": "0x66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925"
+    },
+    {
+      "n": 2,
+      "root": "0xe4c3fc968b71f37270b697b91b272b376d2550fd1223eb5144cc2df4d95e5ef7"
+    },
+    {
+      "n": 3,
+      "root": "0xc2006a1b3574bb0b0cfab9d600f0dc152bbe922da967147030b9c7dcee3ca4c8"
+    },
+    {
+      "n": 4,
+      "root": "0xc180fe647231f3803ca5e2677b798deeffa8fb783e36a2bbde2c378ef2ed3ee1"
+    },
+    {
+      "n": 5,
+      "root": "0x3bda568ae89bb88e209e98a2eb03b38ce596c360221fd3e0d4c2a680d62e5bcd"
+    },
+    {
+      "n": 6,
+      "root": "0xb5aea49e3856e46d88086e82e9efed38ec3cc33edf4bbb67a743fee74a04cd7f"
+    },
+    {
+      "n": 7,
+      "root": "0x59bf8beb2a29234f5ccb9fbe00e189d6f82d73e56eae18a04ff79a9f9ccf730a"
+    },
+    {
+      "n": 8,
+      "root": "0x6ce28ba359d3651cf863b383d186a4975c3b6cce81fdcc06e2dd6bccab071deb"
+    },
+    {
+      "n": 9,
+      "root": "0x0efaba49aca1f3f91fa4118cd82aedf3c040b2e3c44c29e515e6cae6ad69881d"
+    },
+    {
+      "n": 10,
+      "root": "0xd93a15fa9abff9cfd8fc35cc50402130457d42a68c2c0d7c2f4736fc4517e16c"
+    },
+    {
+      "n": 11,
+      "root": "0xf83636106f84119f3c2e1c42d2e572be64fedf548c1d11e6b3fd87600c0d0566"
+    },
+    {
+      "n": 12,
+      "root": "0xa48c05232f6b6d913beed365b988fc4a6535503531a67980911e04202fdace75"
+    },
+    {
+      "n": 13,
+      "root": "0xbf73fc159f3f35bcc66710b4da4f35b8fb222be20448cb19ed85964e17225df7"
+    },
+    {
+      "n": 14,
+      "root": "0x61fa8232f5f0500b56ce1303448f2d8cbd8e8fdb90118d619d90e8d3051acb96"
+    },
+    {
+      "n": 15,
+      "root": "0xe5e38774b9940d9f9dc5af4ff1c34adb03452eb23e701b383a046f380e194cc5"
+    },
+    {
+      "n": 16,
+      "root": "0x0c73421e32c37c0b6dc300e1b44ca7d429296e00b03d0d15940f1314dedd1cb6"
+    },
+    {
+      "n": 17,
+      "root": "0x31e44f37e52d80bd9072ae9d2c6e4caddf9b32e4f185e872793aef68d5da7eff"
+    },
+    {
+      "n": 18,
+      "root": "0x3e84d42dd81d38e01438a274327d321d3d6ff87703feea09ee3050df83396bff"
+    },
+    {
+      "n": 19,
+      "root": "0x70df38947d86c2b2008403576e9b9f9401e74da07fc633f879a221c53f50b7ea"
+    },
+    {
+      "n": 20,
+      "root": "0x4e71300b5e2a1e4e081a41209ca47a285bbee37013564167828ebf2abd9eb685"
+    },
+    {
+      "n": 21,
+      "root": "0x2ee741ed48858e6d5da48f3077068dee16013cb61966a72deb46915b85b9616f"
+    },
+    {
+      "n": 22,
+      "root": "0x4e199cefbdc916ae8c521479596763266af1c5689a275cefc4212e470271ab74"
+    },
+    {
+      "n": 23,
+      "root": "0x6d6c21b30fdf9afcf4192ed50665b1e95853687d3f7687baa59b7433da46f5e1"
+    },
+    {
+      "n": 24,
+      "root": "0x61a5503d7a365aac2291ee1fa30e9fe1889b8782405e31e8dd0fd2bbee397500"
+    },
+    {
+      "n": 25,
+      "root": "0x5e1ab5f65f61375762fc29d1e91a780c88fff1d92cf7b9a903f690ddd9848f41"
+    },
+    {
+      "n": 26,
+      "root": "0x4cefb727fef72bc7e34c6ade7c719eeffeb874369f4565b81d8c4e51745a11f6"
+    },
+    {
+      "n": 27,
+      "root": "0x948368e1d4ebea1fe40f5568e1819dc4094ea6788bfb4f9e569b9a6fd11ceb20"
+    },
+    {
+      "n": 28,
+      "root": "0x2e3d0df636d4e4ba3b3f9ad0d0fea0b5ca35bb125d6bd4882dd1d639574d1d95"
+    },
+    {
+      "n": 29,
+      "root": "0x00b56423faeadf59158d1093a24a1a8e66874d2da97c1812a28367f66ff577b9"
+    },
+    {
+      "n": 30,
+      "root": "0x696c40cb03aaba13b28a8a8c3a1235c594f9efb613ef153bc236fd552f5c1cae"
+    },
+    {
+      "n": 31,
+      "root": "0xebc6f6f67412f92641934c3f973880899cef51f58fc49a3bea43b3716a9ce61d"
+    },
+    {
+      "n": 32,
+      "root": "0x214c232f53d26996b8853fec69d216ea4683c5465f4e0ab0d335ad7e201478bf"
+    },
+    {
+      "n": 33,
+      "root": "0x4ae9d4e300550a7c808c2ca5256e2b6f346be1e779e4ef53d980e8b0aa112d26"
+    }
+  ],
+  "profile": "default/v1",
+  "root": "0x28994334015b2912b3fbed1d2849bd80cd1b7dd9b54e747a815e57fd8049ff2d",
+  "schema": "novelty-manifest/v1",
+  "submissions": {
+    "dupFile": {
+      "digest": "0x2de29fc18b6022abcbce6de0f84c3571ff5633af947825a2ef512f4151217115",
+      "entry": 8
+    },
+    "dupJson": {
+      "digest": "0x6907fcca702ca823f0aa63c25eb25b5af3521e0b3960f6ca62484892fb045d93",
+      "entry": 9
+    },
+    "dupTree": {
+      "digest": "0xcd65ac1048d65bab525055cfa36a0b570e2ac9945e7e7efc1b507ffc73e1af9b",
+      "entry": 11
+    },
+    "novel": {
+      "digest": "0x728a4665b72afb694560b0b5cc5be531489abd93d6d2cab82b70318e3788aa7d"
+    }
+  }
+}
