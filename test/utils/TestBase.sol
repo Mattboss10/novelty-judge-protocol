@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 pragma solidity 0.8.30;
 
 /// @dev The subset of Foundry cheatcodes this suite uses. The repo vendors this instead of depending on

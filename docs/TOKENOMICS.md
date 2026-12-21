@@ -111,9 +111,10 @@ institutions willing to build on the protocol.
   versioned; plug-in normalizers let domains (code ASTs, chemistry graphs, CAD) add structural matching.
 - **Integrations**: `NoveltyLens` previews settlements; events carry every pointer (CIDs, proofs, rulings)
   for indexers.
-- **License**: the code is MIT today (permissive, matches OpenZeppelin). Apache-2.0 adds an explicit patent
-  grant, which some institutions prefer for a protocol about inventions. BUSL-style delayed licenses would
-  limit forks but contradict "open". **This is the maintainers' decision to make before launch.**
+- **License**: Apache-2.0. It is as permissive as MIT for builders and adds an explicit patent grant with
+  patent-retaliation termination. Institutions working on inventions often require that before they
+  contribute. It stays compatible with the MIT-licensed OpenZeppelin code it builds on. BUSL-style delayed
+  licences were rejected because they would contradict "open".
 
 ## 5. Rollout
 

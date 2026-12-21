@@ -164,4 +164,5 @@ module docstring for how Unicode normalization is pinned).
 
 ## License
 
-MIT (see `LICENSE`). See the licensing note in `docs/TOKENOMICS.md` before choosing a final license.
+Apache-2.0 (see `LICENSE` and `NOTICE`). The explicit patent grant matters for a protocol about inventions:
+contributors license any patents their contributions read on, and lose that license if they sue over the code.
